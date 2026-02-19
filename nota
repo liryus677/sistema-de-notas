@@ -1,0 +1,9 @@
+import java.util.Scanner;
+public class Main {
+    public static void main (String[] args) {
+        Scanner teclado = new Scanner(System.in);
+        String n = teclado.next();
+        double nota = teclado.nextDouble();
+        System.out.println("você é o " + n + " que tirou " + nota + " certo? ");
+    }
+}
